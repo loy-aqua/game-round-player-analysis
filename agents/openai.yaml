@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Round Player Analysis"
+  short_description: "Lightweight slots and wheel player CSV analysis"
+  default_prompt: "Use $game-round-player-analysis to analyze this player round CSV and produce profit/RTP findings."

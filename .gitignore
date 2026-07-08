@@ -1,0 +1,14 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+env/
+outputs/
+real_data/
+private_data/
+*.log
+*.parquet
+*.xlsx
+*.xls
